@@ -1,5 +1,11 @@
 Hi , this is Saikat , from Kolkata . 
-Currently working on EPAM System as a Full Stack Developer (Python.core).
+<<<<<<< HEAD
+Currently working on EPAM System as a Junior Software Engineer (Python.core).
+// change " Backend dev " for merge conflit
+=======
+Currently working on EPAM System as a Junior Software Engineer (Python.core).
+// change " Full Stack Developer " for merge conflit
+>>>>>>> feature/design
 
 Thank you for Visiting My Profile.
 
